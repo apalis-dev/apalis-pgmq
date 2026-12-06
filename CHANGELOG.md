@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0](https://github.com/apalis-dev/apalis-pgmq/releases/tag/v0.3.0)
+
 - *deps(deps)*: bump apalis-workflow from 1.2.0 to 1.3.0 ([#72](https://github.com/apalis-dev/apalis-pgmq/pull/72))
 ## [0.2.0](https://github.com/apalis-dev/apalis-pgmq/releases/tag/v0.2.0)
 
