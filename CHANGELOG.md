@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0](https://github.com/apalis-dev/apalis-pgmq/releases/tag/v0.4.0)
+
 - *deps(deps)*: bump serde from 1.0.229 to 1.0.230 ([#76](https://github.com/apalis-dev/apalis-pgmq/pull/76))
 ## [0.3.0](https://github.com/apalis-dev/apalis-pgmq/releases/tag/v0.3.0)
 
