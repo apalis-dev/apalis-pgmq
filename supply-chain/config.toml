@@ -121,7 +121,7 @@ version = "1.12.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.cc]]
-version = "1.15.0"
+version = "1.16.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.cfg-if]]
@@ -441,7 +441,7 @@ version = "1.0.19"
 criteria = "safe-to-deploy"
 
 [[exemptions.js-sys]]
-version = "0.3.107"
+version = "0.3.108"
 criteria = "safe-to-deploy"
 
 [[exemptions.kv-log-macro]]
@@ -621,7 +621,7 @@ version = "0.2.21"
 criteria = "safe-to-deploy"
 
 [[exemptions.proc-macro2]]
-version = "1.0.107"
+version = "1.0.112"
 criteria = "safe-to-deploy"
 
 [[exemptions.quote]]
@@ -685,7 +685,7 @@ version = "0.37.28"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustix]]
-version = "1.1.6"
+version = "1.1.7"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustls]]
@@ -857,7 +857,7 @@ version = "1.0.69"
 criteria = "safe-to-deploy"
 
 [[exemptions.thiserror]]
-version = "2.0.21"
+version = "2.0.24"
 criteria = "safe-to-deploy"
 
 [[exemptions.thiserror-impl]]
@@ -865,7 +865,7 @@ version = "1.0.69"
 criteria = "safe-to-deploy"
 
 [[exemptions.thiserror-impl]]
-version = "2.0.21"
+version = "2.0.24"
 criteria = "safe-to-deploy"
 
 [[exemptions.tinystr]]
@@ -877,7 +877,7 @@ version = "1.13.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.tokio]]
-version = "1.54.2"
+version = "1.55.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.tokio-macros]]
@@ -957,7 +957,7 @@ version = "1.0.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.uuid]]
-version = "1.29.3"
+version = "1.30.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.value-bag]]
@@ -985,23 +985,23 @@ version = "0.1.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.wasm-bindgen]]
-version = "0.2.130"
+version = "0.2.131"
 criteria = "safe-to-deploy"
 
 [[exemptions.wasm-bindgen-futures]]
-version = "0.4.80"
+version = "0.4.81"
 criteria = "safe-to-deploy"
 
 [[exemptions.wasm-bindgen-macro]]
-version = "0.2.130"
+version = "0.2.131"
 criteria = "safe-to-deploy"
 
 [[exemptions.wasm-bindgen-macro-support]]
-version = "0.2.130"
+version = "0.2.131"
 criteria = "safe-to-deploy"
 
 [[exemptions.wasm-bindgen-shared]]
-version = "0.2.130"
+version = "0.2.131"
 criteria = "safe-to-deploy"
 
 [[exemptions.web-time]]
