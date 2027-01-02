@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump tokio from 1.55.0 to 1.55.1 ([#84](https://github.com/apalis-dev/apalis-pgmq/pull/84))
 ## [0.6.0](https://github.com/apalis-dev/apalis-pgmq/releases/tag/v0.6.0)
 
 - *deps(deps)*: bump tokio from 1.54.2 to 1.55.0 ([#81](https://github.com/apalis-dev/apalis-pgmq/pull/81))
